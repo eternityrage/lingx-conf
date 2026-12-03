@@ -1366,7 +1366,9 @@
     "him vs them",
     "firefighter vs fireman",
     "fast vs fastly",
-    "clear vs clearly"
+    "clear vs clearly",
+    "london, which is the capital of the uk vs london which is the capital of the uk",
+    "very (gradable) vs perfectly (non-gradable)"
   ],
-  "last_updated": "2026-12-02T15:13:42.361289"
+  "last_updated": "2026-12-03T02:18:51.301278"
 }
