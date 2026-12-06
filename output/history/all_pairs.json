@@ -1396,7 +1396,9 @@
     "take off vs land (return/approach)",
     "return vs leave",
     "which (non-restrictive) vs where (restrictive)",
-    "that (restrictive) vs whose (non-restrictive)"
+    "that (restrictive) vs whose (non-restrictive)",
+    "under vs beneath (literal position vs formality)",
+    "to vs toward"
   ],
-  "last_updated": "2026-12-06T00:19:31.881337"
+  "last_updated": "2026-12-06T10:38:28.129446"
 }
