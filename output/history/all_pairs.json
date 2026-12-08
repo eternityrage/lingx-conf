@@ -1420,7 +1420,9 @@
     "didn’t you vs did you not",
     "hasn’t he vs has he not",
     "ours vs us (formal vs casual possessive vs object)",
-    "latin plural of \"index\" vs english plural"
+    "latin plural of \"index\" vs english plural",
+    "agentless passive vs explicit subject",
+    "passive voice consistency vs mixed voice confusion"
   ],
-  "last_updated": "2026-12-08T18:54:55.116502"
+  "last_updated": "2026-12-08T21:59:56.078092"
 }
