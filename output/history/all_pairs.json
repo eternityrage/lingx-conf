@@ -1510,7 +1510,9 @@
     "ambiguous passive vs precise active",
     "passive voice for actions the reader can perform vs passive that hides the actor",
     "compound modifier vs standalone adjective (no hyphen)",
-    "participle compound with -ed/-ing (hyphen)"
+    "participle compound with -ed/-ing (hyphen)",
+    "two-year vs two year",
+    "high-school vs high school"
   ],
-  "last_updated": "2026-12-17T16:45:02.318261"
+  "last_updated": "2026-12-17T19:10:15.134529"
 }
