@@ -1506,7 +1506,9 @@
     "there isn’t no problem vs there isn’t a problem",
     "there’s no way i can’t go vs there’s no way i can go",
     "whereof vs of which",
-    "aforementioned vs previous"
+    "aforementioned vs previous",
+    "ambiguous passive vs precise active",
+    "passive voice for actions the reader can perform vs passive that hides the actor"
   ],
-  "last_updated": "2026-12-17T08:39:21.228931"
+  "last_updated": "2026-12-17T13:37:26.211541"
 }
