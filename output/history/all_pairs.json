@@ -1508,7 +1508,9 @@
     "whereof vs of which",
     "aforementioned vs previous",
     "ambiguous passive vs precise active",
-    "passive voice for actions the reader can perform vs passive that hides the actor"
+    "passive voice for actions the reader can perform vs passive that hides the actor",
+    "compound modifier vs standalone adjective (no hyphen)",
+    "participle compound with -ed/-ing (hyphen)"
   ],
-  "last_updated": "2026-12-17T13:37:26.211541"
+  "last_updated": "2026-12-17T16:45:02.318261"
 }
