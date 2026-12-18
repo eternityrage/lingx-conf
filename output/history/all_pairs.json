@@ -1514,7 +1514,9 @@
     "two-year vs two year",
     "high-school vs high school",
     "hereby vs heryby",
-    "therein vs theirin"
+    "therein vs theirin",
+    "yesterday vs the day before (time expression shift)",
+    "pronoun/person agreement in indirect speech (wrong pronoun after tense reporting)"
   ],
-  "last_updated": "2026-12-17T22:19:08.816288"
+  "last_updated": "2026-12-18T08:30:59.405571"
 }
