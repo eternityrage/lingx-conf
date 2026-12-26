@@ -1600,7 +1600,9 @@
     "over vs above (over the bridge vs above the bridge)",
     "through vs across (through the park vs across the park)",
     "ain’t no vs no",
-    "couldn’t care less vs could care less (dialect/nonstandard ambiguity)"
+    "couldn’t care less vs could care less (dialect/nonstandard ambiguity)",
+    "use active voice vs use passive voice",
+    "incorrect passive with wrong verb form vs correct active"
   ],
-  "last_updated": "2026-12-26T18:59:02.439662"
+  "last_updated": "2026-12-26T22:10:29.357198"
 }
