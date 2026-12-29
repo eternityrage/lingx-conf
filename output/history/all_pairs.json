@@ -1628,7 +1628,9 @@
     "guest vs gheist",
     "listen vs lsten",
     "ain’t no vs not any (nonstandard double negative)",
-    "nothing vs not ... anything (double negative avoidance)"
+    "nothing vs not ... anything (double negative avoidance)",
+    "passive voice vs unnecessarily passive when agent is known",
+    "passive voice with correct participle vs wrong verb form in passive"
   ],
-  "last_updated": "2026-12-29T21:25:04.791952"
+  "last_updated": "2026-12-29T23:49:14.442808"
 }
