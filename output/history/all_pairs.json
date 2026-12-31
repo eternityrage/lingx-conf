@@ -1640,7 +1640,9 @@
     "him vs hisself (casual/nonstandard)",
     "object form after than (than i vs than me)",
     "part and parcel vs parcel and part",
-    "needle in a haystack vs needle in a hay stack"
+    "needle in a haystack vs needle in a hay stack",
+    "when (zero) vs if (future/conditional) confusion",
+    "mixed conditionals (second vs third time mix) - will/would mismatch"
   ],
-  "last_updated": "2026-12-31T09:38:40.840308"
+  "last_updated": "2026-12-31T14:48:29.104817"
 }
