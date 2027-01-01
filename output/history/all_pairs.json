@@ -1656,7 +1656,9 @@
     "piece of cake vs piece of cake",
     "under the weather vs in the weather",
     "kudos vs kudos to",
-    "regarding vs concerning"
+    "regarding vs concerning",
+    "emphasis on passive vs unnecessarily passive (agent known)",
+    "be good at vs do well at"
   ],
-  "last_updated": "2027-01-01T21:24:38.318630"
+  "last_updated": "2027-01-01T23:55:13.963287"
 }
